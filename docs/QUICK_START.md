@@ -11,7 +11,7 @@ npm install
 ```bash
 npm run dev
 ```
-This opens the app automatically at `http://localhost:3001` with hot module reloading enabled.
+This opens the app automatically at `http://localhost:4222` with hot module reloading enabled.
 
 ### 3. Build for Production
 ```bash
@@ -120,7 +120,7 @@ docker run -p 3000:80 wave-particle
 ## Troubleshooting
 
 ### Port Already in Use
-If port 3001 is in use, edit `vite.config.ts`:
+If port 4222 is in use, edit `vite.config.ts`:
 ```ts
 server: {
   port: 3002,  // Change to any available port

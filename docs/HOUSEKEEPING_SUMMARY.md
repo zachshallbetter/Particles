@@ -36,7 +36,7 @@
 
 ### ✅ What's Working
 
-- **Development**: `npm run dev` → localhost:3001 with hot reload
+- **Development**: `npm run dev` → localhost:4222 with hot reload
 - **Building**: `npm run build` → optimized /dist folder
 - **Preview**: `npm run preview` → test production locally
 - **All Features**: Particles, waves, effects fully functional
@@ -160,9 +160,7 @@ The project is now:
 - ✅ Deployable (works anywhere)
 - ✅ Maintainable (best practices documented)
 
-**Status**: Production Ready
-
-No issues. No tech debt. Ready to ship.
+**Status**: Work in progress. These notes record a housekeeping pass; the root README's "Status and limitations" section lists what currently fails.
 
 ---
 

@@ -134,7 +134,7 @@ All imports use the `@/` prefix which resolves to the root directory:
 ## Scripts
 
 ```bash
-npm run dev       # Start development server (port 3001)
+npm run dev       # Start development server (port 4222)
 npm run build     # Build for production (/dist)
 npm run preview   # Preview production build locally
 npm run lint      # Run ESLint

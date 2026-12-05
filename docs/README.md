@@ -6,7 +6,7 @@ This is a refactored version of the Wave Particle System converted from Next.js 
 
 - **Removed Next.js dependencies**: Switched from `next` to Vite for building
 - **Client-side only**: Eliminated server-side rendering, now purely client-side React
-- **Simplified structure**: Removed `/app` directory, now uses `/src` with standard React patterns
+- **Vite entry in `/src`**: the Vite app lives in `/src`; the old Next.js-style `/app` pages are still in the repository
 - **Better export**: Now exports cleanly to static files that work locally without a server
 - **Development server**: Uses Vite dev server instead of Next.js dev server
 - **Build output**: Creates static `/dist` folder that can be served directly
@@ -17,7 +17,7 @@ This is a refactored version of the Wave Particle System converted from Next.js 
 # Install dependencies
 npm install
 
-# Start development server (opens at http://localhost:3001)
+# Start development server (opens at http://localhost:4222)
 npm run dev
 
 # Build for production
@@ -82,7 +82,7 @@ npm run build
 - Clear Vite cache: `rm -rf dist` and rebuild
 
 ### Development Issues  
-- Check that port 3001 is available
+- Check that port 4222 is available
 - Ensure Node.js 18+ is installed
 
 ### Export Issues

@@ -1,6 +1,6 @@
 # Interactive Element Effects API - Complete Documentation
 
-A production-ready API for applying sophisticated particle, wave, and visual effects to any DOM element. Enable interactive animations on buttons, inputs, cards, links, notifications, and more.
+An API for applying sophisticated particle, wave, and visual effects to any DOM element. Enable interactive animations on buttons, inputs, cards, links, notifications, and more.
 
 ## 🚀 Quick Start
 

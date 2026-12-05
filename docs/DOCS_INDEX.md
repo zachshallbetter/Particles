@@ -46,7 +46,7 @@ Quick links to all project documentation and guides.
 ```bash
 # Development
 npm install              # First time setup
-npm run dev              # Start dev server (localhost:3001)
+npm run dev              # Start dev server (localhost:4222)
 
 # Building
 npm run build            # Create production build
@@ -111,5 +111,5 @@ All paths use `@/` alias (e.g., `@/components/WaveParticles.tsx`)
 ---
 
 **Last Updated**: 2026-01-20
-**Status**: ✅ Production Ready
+**Status**: Work in progress; see "Status and limitations" in the root README
 **Next Action**: `npm run dev` to start building!
