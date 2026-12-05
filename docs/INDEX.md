@@ -24,7 +24,7 @@
 ```bash
 # Development
 npm install              # Setup (first time only)
-npm run dev              # Start dev server → localhost:3001
+npm run dev              # Start dev server → localhost:4222
 npm run build            # Build for production
 npm run preview          # Test production build locally
 
@@ -255,7 +255,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3001 in your browser.
+Then open http://localhost:4222 in your browser.
 
 For questions, check [DOCS_INDEX.md](./docs/DOCS_INDEX.md).
 

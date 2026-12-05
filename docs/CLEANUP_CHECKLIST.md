@@ -91,7 +91,7 @@ The alias `@/` still points to root, so imports don't break even after moving!
 - All features: Functional
 - Performance: Optimized
 
-**Action Required**: None - project is production-ready
+**Action Required**: Fix the failing tests and type errors listed under "Status and limitations" in the root README
 
 **Recommended Next Steps**:
 1. Deploy to production and verify

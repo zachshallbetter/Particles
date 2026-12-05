@@ -139,7 +139,7 @@ const apiUrl = import.meta.env.VITE_API_URL
 ### Development
 ```bash
 npm run dev
-# Starts Vite server at http://localhost:3001
+# Starts Vite server at http://localhost:4222
 # HMR (Hot Module Reload) enabled
 # Source maps available for debugging
 ```
@@ -258,7 +258,7 @@ CMD ["nginx", "-g", "daemon off;"]
 1. **Dev Server**
    ```bash
    npm run dev
-   # Should start instantly and open http://localhost:3001
+   # Should start instantly and open http://localhost:4222
    ```
 
 2. **Building**

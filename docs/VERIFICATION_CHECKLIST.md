@@ -34,11 +34,11 @@ Expected results:
 - ✅ React and Vite listed in dependencies
 - ✅ Build completes without errors
 - ✅ `/dist` folder created with index.html, assets/
-- ✅ Dev server starts on `http://localhost:3001`
+- ✅ Dev server starts on `http://localhost:4222`
 
 ## ✅ Application Verification
 
-Once dev server is running at `http://localhost:3001`:
+Once dev server is running at `http://localhost:4222`:
 
 - [ ] Page loads without errors
 - [ ] Canvas is visible (dark background)
@@ -161,7 +161,7 @@ Expected:
 
 ### Issue: Port 3001 already in use
 - **Solution**: `npm run dev -- --port 3002`
-- **Alternative**: Kill process using port 3001
+- **Alternative**: Kill process using port 4222
 
 ### Issue: HMR not working
 - **Solution**: Hard refresh browser (Cmd+Shift+R / Ctrl+Shift+R)
