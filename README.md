@@ -1,6 +1,8 @@
 # Wave Particle System
 
-A React and Vite app that renders animated waves and interactive particle emitters on a canvas, plus a set of components that attach particle and wave effects to buttons, cards and other DOM elements. It is a front-end experiment for developers.
+**Build interactive canvas waves and particle effects in React.** Use the Vite demo to explore emitters, or see how effects attach to buttons, cards, and other DOM elements.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 ## Quick start
 
